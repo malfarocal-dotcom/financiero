@@ -1,0 +1,11 @@
+C:\Users\USER\Desktop\financierio_web\PrestamosFinancieros.Dominio\bin\Debug\net8.0\PrestamosFinancieros.Dominio.deps.json
+C:\Users\USER\Desktop\financierio_web\PrestamosFinancieros.Dominio\bin\Debug\net8.0\PrestamosFinancieros.Dominio.dll
+C:\Users\USER\Desktop\financierio_web\PrestamosFinancieros.Dominio\bin\Debug\net8.0\PrestamosFinancieros.Dominio.pdb
+C:\Users\USER\Desktop\financierio_web\PrestamosFinancieros.Dominio\obj\Debug\net8.0\PrestamosFinancieros.Dominio.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\Desktop\financierio_web\PrestamosFinancieros.Dominio\obj\Debug\net8.0\PrestamosFinancieros.Dominio.AssemblyInfoInputs.cache
+C:\Users\USER\Desktop\financierio_web\PrestamosFinancieros.Dominio\obj\Debug\net8.0\PrestamosFinancieros.Dominio.AssemblyInfo.cs
+C:\Users\USER\Desktop\financierio_web\PrestamosFinancieros.Dominio\obj\Debug\net8.0\PrestamosFinancieros.Dominio.csproj.CoreCompileInputs.cache
+C:\Users\USER\Desktop\financierio_web\PrestamosFinancieros.Dominio\obj\Debug\net8.0\PrestamosFinancieros.Dominio.dll
+C:\Users\USER\Desktop\financierio_web\PrestamosFinancieros.Dominio\obj\Debug\net8.0\refint\PrestamosFinancieros.Dominio.dll
+C:\Users\USER\Desktop\financierio_web\PrestamosFinancieros.Dominio\obj\Debug\net8.0\PrestamosFinancieros.Dominio.pdb
+C:\Users\USER\Desktop\financierio_web\PrestamosFinancieros.Dominio\obj\Debug\net8.0\ref\PrestamosFinancieros.Dominio.dll
