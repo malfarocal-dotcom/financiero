@@ -1,2 +1,0 @@
-# financiero
-Empresa financiera 
