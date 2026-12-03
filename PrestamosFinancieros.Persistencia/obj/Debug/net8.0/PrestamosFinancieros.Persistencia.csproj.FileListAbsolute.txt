@@ -1,0 +1,15 @@
+C:\Users\USER\Desktop\financierio_web\PrestamosFinancieros.Persistencia\bin\Debug\net8.0\PrestamosFinancieros.Persistencia.deps.json
+C:\Users\USER\Desktop\financierio_web\PrestamosFinancieros.Persistencia\bin\Debug\net8.0\PrestamosFinancieros.Persistencia.dll
+C:\Users\USER\Desktop\financierio_web\PrestamosFinancieros.Persistencia\bin\Debug\net8.0\PrestamosFinancieros.Persistencia.pdb
+C:\Users\USER\Desktop\financierio_web\PrestamosFinancieros.Persistencia\bin\Debug\net8.0\PrestamosFinancieros.Dominio.dll
+C:\Users\USER\Desktop\financierio_web\PrestamosFinancieros.Persistencia\bin\Debug\net8.0\PrestamosFinancieros.Dominio.pdb
+C:\Users\USER\Desktop\financierio_web\PrestamosFinancieros.Persistencia\obj\Debug\net8.0\PrestamosFinancieros.Persistencia.csproj.AssemblyReference.cache
+C:\Users\USER\Desktop\financierio_web\PrestamosFinancieros.Persistencia\obj\Debug\net8.0\PrestamosFinancieros.Persistencia.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\Desktop\financierio_web\PrestamosFinancieros.Persistencia\obj\Debug\net8.0\PrestamosFinancieros.Persistencia.AssemblyInfoInputs.cache
+C:\Users\USER\Desktop\financierio_web\PrestamosFinancieros.Persistencia\obj\Debug\net8.0\PrestamosFinancieros.Persistencia.AssemblyInfo.cs
+C:\Users\USER\Desktop\financierio_web\PrestamosFinancieros.Persistencia\obj\Debug\net8.0\PrestamosFinancieros.Persistencia.csproj.CoreCompileInputs.cache
+C:\Users\USER\Desktop\financierio_web\PrestamosFinancieros.Persistencia\obj\Debug\net8.0\Prestamo.FDB3A1D1.Up2Date
+C:\Users\USER\Desktop\financierio_web\PrestamosFinancieros.Persistencia\obj\Debug\net8.0\PrestamosFinancieros.Persistencia.dll
+C:\Users\USER\Desktop\financierio_web\PrestamosFinancieros.Persistencia\obj\Debug\net8.0\refint\PrestamosFinancieros.Persistencia.dll
+C:\Users\USER\Desktop\financierio_web\PrestamosFinancieros.Persistencia\obj\Debug\net8.0\PrestamosFinancieros.Persistencia.pdb
+C:\Users\USER\Desktop\financierio_web\PrestamosFinancieros.Persistencia\obj\Debug\net8.0\ref\PrestamosFinancieros.Persistencia.dll
